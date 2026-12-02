@@ -4,7 +4,7 @@
 
 Code accompanying the paper
 
-> S. Aghaei, I.-R. Solovastru, G. Princz, B. Tekin.
+> S. Aghaei, I.-R. Solovastru, B. Tekin, G. Princz.
 > **Preparing Industrial Alarm Logs for Predictive Maintenance: A Configurable Curation Framework.**
 
 Alarm and machine state logs recorded by programmable logic controllers (PLCs) are widely
